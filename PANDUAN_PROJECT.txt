@@ -1,0 +1,35 @@
+PANDUAN MEMBUKA PROJECT DARI TERMINAL (LARAGON)
+=================================================
+
+1. BUKA LARAGON
+   - Jalankan aplikasi Laragon.
+   - Klik tombol "Start All" (pastikan Apache & MySQL aktif/hijau).
+
+2. BUKA TERMINAL
+   - Klik tombol "Terminal" di menu bawah Laragon.
+
+3. MASUK KE FOLDER PROJECT
+   - Ketik perintah ini lalu tekan Enter:
+     cd "C:\laragon\www\WORDPRESS MAGANGG"
+
+4. PERINTAH PENTING (Script yang sudah dibuat)
+
+   A. JIKA LUPA PASSWORD (Reset Password):
+   ---------------------------------------
+   "C:\laragon\bin\php\php-8.1.10-Win32-vs16-x64\php.exe" "reset-password.php"
+
+   B. JIKA THEME ERROR (Fix Theme):
+   --------------------------------
+   "C:\laragon\bin\php\php-8.1.10-Win32-vs16-x64\php.exe" "fix-theme.php"
+
+   C. JIKA MAU SETUP ULANG LANDING PAGE:
+   -------------------------------------
+   "C:\laragon\bin\php\php-8.1.10-Win32-vs16-x64\php.exe" "setup-landing-page.php"
+
+5. AKSES WEBSITE DI BROWSER
+   - Landing Page: http://localhost/WORDPRESS%20MAGANGG/?pagename=tour-kediri-landing
+   - Admin Login:  http://localhost/WORDPRESS%20MAGANGG/wp-admin/
+
+CATATAN:
+- Jangan lupa tanda kutip ("") karena nama foldermu ada spasinya.
+- Terminal bawaan Laragon (Cmder) tidak butuh tanda '&' di depan path PHP.
